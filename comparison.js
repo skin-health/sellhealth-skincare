@@ -96,6 +96,36 @@
       "guarantee": "60-Day Money-Back Guarantee",
       "affiliateUrl": "https://21ac6covthykdn0bzbwe5hhh1d.hop.clickbank.net",
       "reviewUrl": "/hydrossential-review.html"
+    },
+    {
+      "key": "paulas-choice-bha",
+      "name": "Paula's Choice 2% BHA",
+      "brand": "Paula's Choice",
+      "category": "BHA Pore Exfoliant",
+      "active": "2% Salicylic Acid (pH 3.2–3.8)",
+      "img": "/img/optimized/paulas-choice-bha-audit.webp",
+      "score": 88,
+      "concern": "Pore Congestion & Sebum Control",
+      "price": "Amazon (paid link)",
+      "guarantee": "Retail Return Policy",
+      "ctaLabel": "Check Price",
+      "affiliateUrl": "https://www.amazon.com/dp/B00949CTQQ?tag=dermaudit-20",
+      "reviewUrl": "/paulas-choice-2-bha-review.html"
+    },
+    {
+      "key": "cerave-retinol",
+      "name": "CeraVe Retinol Serum",
+      "brand": "CeraVe",
+      "category": "Encapsulated Retinol",
+      "active": "Encapsulated Retinol + 3 Ceramides",
+      "img": "/img/optimized/cerave-retinol-audit.webp",
+      "score": 84,
+      "concern": "Uneven Texture & Post-Blemish Marks",
+      "price": "Amazon (paid link)",
+      "guarantee": "Retail Return Policy",
+      "ctaLabel": "Check Price",
+      "affiliateUrl": "https://www.amazon.com/dp/B07XJ7XWLW?tag=dermaudit-20",
+      "reviewUrl": "/cerave-retinol-serum-review.html"
     }
   ],
   "es": [
@@ -394,7 +424,7 @@
         '<td><span class="comp-guar">' + p.guarantee + '</span></td>' +
         '<td>' +
         '<div class="comp-actions">' +
-        '<a class="btn btn-primary comp-btn affiliate-link" href="' + p.affiliateUrl + '" rel="noopener nofollow sponsored" target="_blank" data-product="' + p.key + '" data-placement="comparison-row">' + lbl.viewOffer + ' <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>' +
+        '<a class="btn btn-primary comp-btn affiliate-link" href="' + p.affiliateUrl + '" rel="noopener nofollow sponsored" target="_blank" data-product="' + p.key + '" data-placement="comparison-row">' + (p.ctaLabel || lbl.viewOffer) + ' <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>' +
         '<a class="btn btn-ghost comp-btn" href="' + p.reviewUrl + '">' + lbl.review + '</a>' +
         '</div>' +
         '</td>' +

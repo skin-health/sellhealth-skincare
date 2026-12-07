@@ -167,6 +167,60 @@
         "Ceramide night cream to seal in hydration"
       ],
       "caution": "Uses a proprietary botanical blend that includes Japanese witch hazel and herbal extracts; patch test first if you have reactive or very dry skin."
+    },
+    "pores": {
+      "key": "paulas-choice-bha",
+      "name": "Paula's Choice 2% BHA Liquid Exfoliant",
+      "brand": "Paula's Choice",
+      "active": "2% Salicylic Acid (pH 3.2–3.8) + Green Tea",
+      "badge": "OPTIMAL MATCH: BHA PORE EXFOLIANT",
+      "score": 88,
+      "hook": "Fragrance-free 8-ingredient leave-on 2% salicylic acid liquid at pH 3.2–3.8 that dissolves oil inside pores and skips drying SD alcohol.",
+      "img": "/img/optimized/paulas-choice-bha-audit.webp",
+      "affiliateUrl": "https://www.amazon.com/dp/B00949CTQQ?tag=dermaudit-20",
+      "reviewUrl": "/paulas-choice-2-bha-review.html",
+      "price": "Amazon (paid link)",
+      "guarantee": "Retail Return Policy",
+      "ctaLabel": "Check Price",
+      "am": [
+        "Gentle non-stripping cleanser",
+        "Niacinamide or hydrating barrier serum",
+        "Lightweight oil-free moisturizer",
+        "Broad-spectrum SPF 30+ sunscreen (required when using exfoliating acids)"
+      ],
+      "pm": [
+        "Thorough evening cleanse and pat skin completely dry",
+        "Paula's Choice 2% BHA (apply 2–3 evenings per week on non-retinoid nights)",
+        "Plain ceramide moisturizer to support the lipid barrier"
+      ],
+      "caution": "Do not apply 2% BHA in the same session as retinol, AHAs, or benzoyl peroxide. Alternate nights to prevent barrier stripping and irritation."
+    },
+    "texture": {
+      "key": "cerave-retinol",
+      "name": "CeraVe Skin Renewing Retinol Serum",
+      "brand": "CeraVe",
+      "active": "Encapsulated Retinol + Ceramides NP/AP/EOP + Niacinamide",
+      "badge": "OPTIMAL MATCH: BARRIER-BUFFERED RETINOL",
+      "score": 84,
+      "hook": "Fragrance-free 1 fl oz encapsulated retinol serum paired with three essential ceramides, niacinamide, and hyaluronic acid for gentle beginner tolerance; exact retinol dose is undisclosed.",
+      "img": "/img/optimized/cerave-retinol-audit.webp",
+      "affiliateUrl": "https://www.amazon.com/dp/B07XJ7XWLW?tag=dermaudit-20",
+      "reviewUrl": "/cerave-retinol-serum-review.html",
+      "price": "Amazon (paid link)",
+      "guarantee": "Retail Return Policy",
+      "ctaLabel": "Check Price",
+      "am": [
+        "Gentle hydrating cleanser",
+        "Antioxidant serum (optional Vitamin C)",
+        "Ceramide barrier moisturizer",
+        "Broad-spectrum SPF 30+ sunscreen (mandatory with evening retinol)"
+      ],
+      "pm": [
+        "Evening cleanse and wait until skin is dry",
+        "CeraVe Retinol Serum (1 pump on non-acid nights; avoid eye corners)",
+        "Plain ceramide moisturizer over serum if skin feels tight or dry"
+      ],
+      "caution": "Use in the evening only. Do not layer with 2% BHA, AHAs, or benzoyl peroxide in the same routine; space exfoliating acids to alternate nights."
     }
   },
   "es": {
@@ -869,7 +923,7 @@
       '<p class="quiz-res-hook">' + match.hook + '</p>' +
       '<div class="quiz-res-ctas">' +
       '<a class="btn btn-primary affiliate-link" href="' + match.affiliateUrl + '" rel="noopener nofollow sponsored" target="_blank" data-product="' + match.key + '" data-placement="planner-result">' +
-      ui.viewOffer + ' <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>' +
+      (match.ctaLabel || ui.viewOffer) + ' <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>' +
       '<a class="btn btn-ghost" href="' + match.reviewUrl + '">' + ui.readReview + '</a>' +
       '<span class="quiz-res-price">' + match.price + ' · ' + match.guarantee + '</span>' +
       '</div>' +

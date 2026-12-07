@@ -1,10 +1,10 @@
 # DermAudit Journal — Comprehensive Technical Reference
 
-> Independent, evidence-based skincare review and ingredient analysis journal evaluating anti-aging peptide creams, expression line serums, botanical skin brighteners, under-eye formulas, scar remodeling gels, and botanical hydration serums.
+> Independent, evidence-based skincare review and ingredient analysis journal evaluating anti-aging peptide creams, expression line serums, botanical skin brighteners, under-eye formulas, scar remodeling gels, botanical hydration serums, BHA exfoliants, and encapsulated retinol serums.
 
 ## System & Portfolio Overview
 - **Domain**: https://dermaudit.com
-- **Reviewed Portfolio**: 6 Flagship Skincare Formulations across Core Treatment Categories.
+- **Reviewed Portfolio**: 8 Audited Skincare Formulations across Core Treatment Categories.
 - **Supported Languages**: English (`/`), Spanish (`/es/`), German (`/de/`), French (`/fr/`).
 - **Indexable Pages**: inventory is authoritative in https://dermaudit.com/sitemap.xml; every URL carries reciprocal `hreflang` across EN, ES, DE and FR.
 
@@ -22,10 +22,10 @@
 | **CeraVe Retinol Serum** | Encapsulated Retinol | Encapsulated Retinol, Ceramides NP/AP/EOP, Niacinamide, Hyaluronic Acid | Barrier-buffered 30 ml serum for gentle beginner tolerance; exact retinol percentage is undisclosed. | Amazon Retail |
 
 ## Core Website Architecture
-- [Review Portal](https://dermaudit.com/): Landing page comparing all 6 products, with the conflict matrix.
-- [Review Library](https://dermaudit.com/reviews/): Index of all 6 formulation reviews.
+- [Review Portal](https://dermaudit.com/): Landing page comparing all 8 products, with the conflict matrix.
+- [Review Library](https://dermaudit.com/reviews/): Index of all 8 formulation reviews.
 - [Key Ingredients](https://dermaudit.com/ingredients/): Mechanism, conflict and synergy notes for the 7 actives.
-- [Comparison Matrix](https://dermaudit.com/comparison.html): 3 dedicated side-by-side formulation matchup tables.
+- [Comparison Matrix](https://dermaudit.com/comparison.html): Side-by-side formulation comparison table (8 products in EN; 6 in ES/DE/FR).
 - [Skincare Conflict Matrix](https://dermaudit.com/#matrix): Interactive order-aware compatibility engine over 7 actives, 21 pairs and 42 ordered checks.
 - [Routine Planner](https://dermaudit.com/tools/routine-planner.html): 4-question routine builder.
 - [Research Journal](https://dermaudit.com/blog/): Ingredient mechanism breakdowns and formulation comparisons citing PubMed literature.
@@ -40,10 +40,10 @@
 - [Contact Editorial Desk](https://dermaudit.com/contact.html): Reader inquiries, corrections, and data privacy requests.
 - [Privacy Policy](https://dermaudit.com/privacy.html): GDPR, CCPA, and FTC regulatory disclosures.
 - [Terms of Service](https://dermaudit.com/terms.html): Editorial use, educational disclaimers, third-party guarantees.
-- [Affiliate Disclosure](https://dermaudit.com/affiliate-disclosure.html): SellHealth, ClickBank and Natural Health Source commissions.
+- [Affiliate Disclosure](https://dermaudit.com/affiliate-disclosure.html): SellHealth, ClickBank, Natural Health Source, and Amazon Associates commissions.
 
 ## Multilingual Hubs
-Each locale carries its own home, review library, ingredient guide, FAQ, comparison table, six reviews, research journal with four studies, conflict matrix, peptide study and full legal set.
+English hosts 8 product reviews (6 direct-network + 2 Amazon retail). Spanish, German, and French hubs each carry their own home, review library, ingredient guide, FAQ, comparison table, 6 localized reviews, research journal with 4 studies, conflict matrix, peptide study, and full legal set.
 - **Spanish Hub**: https://dermaudit.com/es/
 - **German Hub**: https://dermaudit.com/de/
 - **French Hub**: https://dermaudit.com/fr/

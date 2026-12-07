@@ -16,7 +16,7 @@
   var ORDER = MATRIX.ORDER;
   function getMatrix() { return MATRIX.getMatrix(); }
 
-  /* ---------- REVIEWS DATA BY LANGUAGE (6 products) ---------- */
+  /* ---------- REVIEWS DATA BY LANGUAGE (8 EN / 6 ES, DE, FR) ---------- */
   var PRODUCTS_BY_LANG = {
   "en": [
     {
@@ -1329,7 +1329,7 @@
     }
   }
 
-  /* ---------- RENDER REVIEWS (5 audited cards) ---------- */
+  /* ---------- RENDER REVIEWS (fallback when static grid is empty) ---------- */
   function renderReviews() {
     var grid = $("reviews-grid");
     if (!grid) return;

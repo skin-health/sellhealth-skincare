@@ -9,14 +9,14 @@
 - The conflict matrix covers 7 actives, 21 ingredient pairs and 42 ordered checks.
 - Order matters: applying A before B can differ from B before A.
 - Scores come from the published methodology, not from merchants.
-- All six reviewed products carry manufacturer-set 60-90 day guarantees.
+- Direct-network reviewed products carry manufacturer-set 60-90 day guarantees; Amazon retail items follow Amazon return terms.
 
 ## Core tools
 - [Skincare Conflict Matrix](/#matrix): Interactive dermatological engine calculating pH compatibility, deactivation risks, and routine conflict checks across 7 clinical actives and 21 pairs.
 - [Routine Planner](/tools/routine-planner.html): Answer 4 questions. Get a personalized evidence-based skincare routine plan.
-- [Comparison Matrix](/comparison.html): Full side-by-side clinical comparison tables evaluating 6 top-tier clinical solutions (Kollagen Intensiv, Synevra UltraLift, Illuminatural 6i, Eyelasticity, Dermefface FX7, Hydrossential) against luxury market alternatives.
+- [Comparison Matrix](/comparison.html): Full side-by-side comparison table evaluating 8 audited skincare formulas (Kollagen Intensiv, Synevra UltraLift, Illuminatural 6i, Eyelasticity, Dermefface FX7, Hydrossential, Paula's Choice 2% BHA, CeraVe Retinol Serum).
 - [Key Ingredients](/ingredients/): Understand 7 core skincare actives: mechanisms, conflicts, synergies, and usage guidelines.
-- [Expert Reviews](/reviews/): Evidence-based reviews of 6 clinical skincare formulas. Pros, cons, ingredient breakdowns, guarantees.
+- [Expert Reviews](/reviews/): Evidence-based reviews of 8 audited skincare formulas. Pros, cons, ingredient breakdowns, guarantees.
 - [FAQ](/faq.html): Answers to common questions about skincare layering, results timelines, guarantees, and sensitive skin safety.
 - [SYN-AKE vs Argireline Guide](/syn-ake-vs-argireline.html): Biochemical comparative analysis of SNARE complex inhibition vs acetylcholine receptor blocking for dynamic expression line relaxation.
 
@@ -43,7 +43,7 @@
 - [Contact Editorial Desk](/contact.html): Corrections, restock updates, and privacy requests.
 - [Privacy Policy](/privacy.html): GDPR, CCPA, and FTC regulatory compliance disclosures.
 - [Terms of Service](/terms.html): Review the terms of service for Derm Audit Journal, covering editorial use, educational disclaimers, affiliate commissions, and...
-- [Affiliate Disclosure](/affiliate-disclosure.html): DermAudit Journal affiliate disclosure. Learn how we earn commissions through SellHealth, ClickBank, and Natural Health Source at...
+- [Affiliate Disclosure](/affiliate-disclosure.html): DermAudit Journal affiliate disclosure for SellHealth, ClickBank, Natural Health Source, and Amazon Associates commissions.
 
 ## Español (es)
 - [Matriz de Conflictos y Activos Faciales](/es/): Herramienta de cuidado facial basada en evidencia. Analice 42 interacciones entre activos, cree rutinas y consulte análisis...
