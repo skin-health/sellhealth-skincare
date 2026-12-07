@@ -29,6 +29,7 @@
 - [Skincare Conflict Matrix](https://dermaudit.com/#matrix): Interactive order-aware compatibility engine over 7 actives, 21 pairs and 42 ordered checks.
 - [Routine Planner](https://dermaudit.com/tools/routine-planner.html): 4-question routine builder.
 - [Research Journal](https://dermaudit.com/blog/): Ingredient mechanism breakdowns and formulation comparisons citing PubMed literature.
+  - [Skin Barrier Science: Humectants vs. Oils](https://dermaudit.com/skin-barrier-water-loss.html)
   - [Under-Eye Circles & Microcirculation](https://dermaudit.com/blog-under-eye-circles-microcirculation.html)
   - [Syn-Coll vs Retinol](https://dermaudit.com/blog-syn-coll-vs-retinol.html)
   - [Dermal Scar Remodeling](https://dermaudit.com/blog-how-to-fade-acne-scars.html)
@@ -43,7 +44,7 @@
 - [Affiliate Disclosure](https://dermaudit.com/affiliate-disclosure.html): SellHealth, ClickBank, Natural Health Source, and Amazon Associates commissions.
 
 ## Multilingual Hubs
-English hosts 8 product reviews (6 direct-network + 2 Amazon retail). Spanish, German, and French hubs each carry their own home, review library, ingredient guide, FAQ, comparison table, 6 localized reviews, research journal with 4 studies, conflict matrix, peptide study, and full legal set.
+English hosts 8 product reviews (6 direct-network + 2 Amazon retail). Spanish, German, and French hubs each carry their own home, review library, ingredient guide, FAQ, comparison table, 6 localized reviews, research journal with 6 papers, conflict matrix, and full legal set.
 - **Spanish Hub**: https://dermaudit.com/es/
 - **German Hub**: https://dermaudit.com/de/
 - **French Hub**: https://dermaudit.com/fr/

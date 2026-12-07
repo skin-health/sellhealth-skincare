@@ -32,6 +32,7 @@
 
 ## Research journal (English)
 - [Research Journal](/blog/): Main research index covering comparative ingredient studies, peptide mechanisms, and barrier defense benchmarks.
+- [Skin Barrier Science Article](/skin-barrier-water-loss.html): Plain-language guide to TEWL, skin pH, dehydrated oily skin, and humectants vs. oils.
 - [Under-Eye Circles Science Article](/blog-under-eye-circles-microcirculation.html): Clinical study on periorbital microcirculation, leaky capillaries, and peptide lymphatic drainage.
 - [Syn-Coll vs Retinol Article](/blog-syn-coll-vs-retinol.html): Clinical comparison between Palmitoyl Tripeptide-5 and Retinol.
 - [Dermal Scar Remodeling Article](/blog-how-to-fade-acne-scars.html): Research paper on scar tissue remodeling using Symglucan and peptides.
@@ -59,6 +60,7 @@
 - [Dermefface FX7 (ES)](/es/dermefface-fx7-review.html): Análisis de la terapia de remodelación de cicatrices con Symglucan.
 - [Hydrossential (ES)](/es/hydrossential-review.html): Análisis del sérum de hidratación botánica con jojoba, gotu kola, té verde y aloe vera.
 - [Revista Clínica (ES)](/es/blog/): Índice de investigaciones clínicas y estudios de ingredientes en español.
+- [Ciencia de la Barrera Cutánea (ES)](/es/skin-barrier-water-loss.html): Guía clara sobre la pérdida de agua transepidérmica (TEWL), pH cutáneo y humectantes frente a aceites.
 - [Estudio Ojeras y Microcirculación (ES)](/es/blog-under-eye-circles-microcirculation.html): Estudio clínico sobre microcirculación periocular, capilares frágiles y drenaje linfático.
 - [Estudio Syn-Coll vs Retinol (ES)](/es/blog-syn-coll-vs-retinol.html): Comparación clínica del péptido Syn-Coll® frente al retinol.
 - [Estudio Remodelación de Cicatrices (ES)](/es/blog-how-to-fade-acne-scars.html): Estudio de regeneración tisular con Symglucan y Pro-Coll-One+.
@@ -86,6 +88,7 @@
 - [Dermefface FX7 (DE)](/de/dermefface-fx7-review.html): Test der Narbenremodelierungs-Therapie mit Symglucan und Pro-Coll-One+.
 - [Hydrossential (DE)](/de/hydrossential-review.html): Test des botanischen Feuchtigkeitsserums mit Jojobaöl, Gotu Kola, Grüntee und Aloe Vera.
 - [Klinisches Magazin (DE)](/de/blog/): Deutsches Studien- und Forschungsverzeichnis zu Wirkstoffen und Hauterneuerung.
+- [Hautbarriere-Wissenschaft (DE)](/de/skin-barrier-water-loss.html): Verständlicher Leitfaden zu TEWL, Säureschutzmantel und Feuchthaltemitteln vs. Ölen.
 - [Augenringe & Mikrozirkulation Studie (DE)](/de/blog-under-eye-circles-microcirculation.html): Studie zu periorbitaler Gefäßpermeabilität, Tyndall-Effekt und Peptid-Lymphdrainage.
 - [Syn-Coll vs. Retinol Studie (DE)](/de/blog-syn-coll-vs-retinol.html): Klinischer Vergleich zwischen Palmitoyl Tripeptide-5 und Retinol.
 - [Narben-Remodeling Studie (DE)](/de/blog-how-to-fade-acne-scars.html): Forschungspapier zur Narbenreduktion mit Symglucan und Pro-Coll-One+.
@@ -113,6 +116,7 @@
 - [Dermefface FX7 (FR)](/fr/dermefface-fx7-review.html): Analyse de la thérapie de remodelage des cicatrices avec Symglucan.
 - [Hydrossential (FR)](/fr/hydrossential-review.html): Analyse du sérum d'hydratation botanique au jojoba, gotu kola, thé vert et aloe vera.
 - [Journal Clinique (FR)](/fr/blog/): Index de recherche clinique et d'études dermatologiques en français.
+- [Science de la Barrière Cutanée (FR)](/fr/skin-barrier-water-loss.html): Guide clair sur la perte insensible en eau (TEWL), le pH cutané et les humectants face aux huiles.
 - [Étude Cernes et Microcirculation (FR)](/fr/blog-under-eye-circles-microcirculation.html): Étude clinique sur la microcirculation périorbitaire, la fragilité capillaire et le drainage lymphatique.
 - [Étude Syn-Coll vs Rétinol (FR)](/fr/blog-syn-coll-vs-retinol.html): Comparaison clinique du peptide Syn-Coll® face au rétinol.
 - [Étude Remodelage Cicatriciel (FR)](/fr/blog-how-to-fade-acne-scars.html): Rapport de recherche sur le lissage des cicatrices avec Symglucan et Pro-Coll-One+.

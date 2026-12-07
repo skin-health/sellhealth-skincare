@@ -682,6 +682,15 @@
   var POSTS_BY_LANG = {
   "en": [
     {
+      "title": "How Your Skin Barrier Holds Water: Humectants vs. Oils",
+      "category": "Barrier Science",
+      "date": "Dec 7, 2026",
+      "iso": "2026-12-07",
+      "readTime": "6 min read",
+      "excerpt": "Why harsh washes let water escape, why dry skin can still look oily, and how water-binding humectants pair with barrier oils.",
+      "url": "/skin-barrier-water-loss.html"
+    },
+    {
       "title": "SYN-AKE vs Argireline: Expression Line Peptides Compared",
       "category": "Neuro-Peptides",
       "date": "Oct 10, 2026",
@@ -698,18 +707,18 @@
       "readTime": "6 min read",
       "excerpt": "How vascular leakage, biliverdin pigment accumulation, and sluggish lymphatic drainage create under-eye shadows, and the peptides that target them.",
       "url": "/blog-under-eye-circles-microcirculation.html"
-    },
-    {
-      "title": "Alpha-Arbutin vs Hydroquinone: Safe Melanin Inhibition",
-      "category": "Formulation Science",
-      "date": "Sep 7, 2026",
-      "iso": "2026-09-07",
-      "readTime": "7 min read",
-      "excerpt": "Why alpha-arbutin safely inhibits tyrosinase activity without the cytotoxic, ochronosis, and rebound hyperpigmentation risks associated with hydroquinone.",
-      "url": "/blog-alpha-arbutin-vs-hydroquinone.html"
     }
   ],
   "es": [
+    {
+      "title": "Cómo tu barrera cutánea retiene el agua: Humectantes vs. Aceites",
+      "category": "Ciencia de Barrera",
+      "date": "7 de diciembre de 2026",
+      "iso": "2026-12-07",
+      "readTime": "6 min de lectura",
+      "excerpt": "Por qué los limpiadores fuertes dejan escapar el agua, por qué una piel seca puede brillar y cómo trabajan juntos humectantes y aceites.",
+      "url": "/es/skin-barrier-water-loss.html"
+    },
     {
       "title": "SYN-AKE frente a Argireline: Comparativa de péptidos para líneas de expresión",
       "category": "Neuropéptidos",
@@ -727,18 +736,18 @@
       "readTime": "6 min de lectura",
       "excerpt": "Cómo la permeabilidad vascular, acumulación de biliverdina y drenaje linfático deficiente provocan ojeras oscuras, y los péptidos que las atenúan.",
       "url": "/es/blog-under-eye-circles-microcirculation.html"
-    },
-    {
-      "title": "Alfa-Arbutina frente a Hidroquinona: Inhibición de melanina sin toxicidad",
-      "category": "Ciencia de Formulación",
-      "date": "7 de septiembre de 2026",
-      "iso": "2026-09-07",
-      "readTime": "7 min de lectura",
-      "excerpt": "Por qué la alfa-arbutina inhibe eficazmente la tirosinasa sin los riesgos citotóxicos, ocronosis y efecto rebote asociados a la hidroquinona.",
-      "url": "/es/blog-alpha-arbutin-vs-hydroquinone.html"
     }
   ],
   "de": [
+    {
+      "title": "Wie deine Hautbarriere Wasser hält: Feuchthaltemittel vs. Öle",
+      "category": "Hautbarriere",
+      "date": "7. Dezember 2026",
+      "iso": "2026-12-07",
+      "readTime": "6 Min. Lesezeit",
+      "excerpt": "Warum scharfe Reiniger Wasser entweichen lassen, warum trockene Haut glänzen kann und wie Feuchthaltemittel mit Ölen wirken.",
+      "url": "/de/skin-barrier-water-loss.html"
+    },
     {
       "title": "SYN-AKE vs. Argireline: Mimikfalten-Peptide im klinischen Vergleich",
       "category": "Neuropeptide",
@@ -756,18 +765,18 @@
       "readTime": "6 Min. Lesezeit",
       "excerpt": "Wie Gefäßdurchlässigkeit, Biliverdin-Pigmente und träge Lymphdrainage periorbitale Schatten erzeugen und welche Peptide gezielt ansetzen.",
       "url": "/de/blog-under-eye-circles-microcirculation.html"
-    },
-    {
-      "title": "Alpha-Arbutin vs. Hydrochinon: Sichere Melaninhemmung ohne Zytotoxizität",
-      "category": "Formel-Wissenschaft",
-      "date": "7. September 2026",
-      "iso": "2026-09-07",
-      "readTime": "7 Min. Lesezeit",
-      "excerpt": "Warum Alpha-Arbutin die Tyrosinase sicher hemmt, ohne die zytotoxischen Ochronose- und Rebound-Risiken von herkömmlichem Hydrochinon.",
-      "url": "/de/blog-alpha-arbutin-vs-hydroquinone.html"
     }
   ],
   "fr": [
+    {
+      "title": "Comment la barrière cutanée retient l'eau : Humectants vs Huiles",
+      "category": "Barrière Cutanée",
+      "date": "7 décembre 2026",
+      "iso": "2026-12-07",
+      "readTime": "6 min de lecture",
+      "excerpt": "Pourquoi les nettoyants forts laissent fuir l'eau, pourquoi une peau sèche brille et comment coopèrent humectants et huiles.",
+      "url": "/fr/skin-barrier-water-loss.html"
+    },
     {
       "title": "SYN-AKE vs Argireline : Comparatif des peptides pour rides d'expression",
       "category": "Neuropeptides",
@@ -785,15 +794,6 @@
       "readTime": "6 min de lecture",
       "excerpt": "Origine des cernes péri-orbitaires : fuites capillaires, stagnation de biliverdine et drainage lymphatique, et les peptides ciblés.",
       "url": "/fr/blog-under-eye-circles-microcirculation.html"
-    },
-    {
-      "title": "Alpha-Arbutine vs Hydroquinone : Dépigmentation sans cytotoxicité",
-      "category": "Science de la Formulation",
-      "date": "7 septembre 2026",
-      "iso": "2026-09-07",
-      "readTime": "7 min de lecture",
-      "excerpt": "Pourquoi l'alpha-arbutine neutralise l'activité de la tyrosinase sans les risques d'ochronose et d'effet rebond associés à l'hydroquinone.",
-      "url": "/fr/blog-alpha-arbutin-vs-hydroquinone.html"
     }
   ]
 };

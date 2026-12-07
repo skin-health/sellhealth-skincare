@@ -14,6 +14,15 @@
   var POSTS_BY_LANG = {
   "en": [
     {
+      "title": "How Your Skin Barrier Holds Water: Humectants vs. Oils",
+      "category": "Barrier Science",
+      "date": "Dec 7, 2026",
+      "iso": "2026-12-07",
+      "readTime": "6 min read",
+      "excerpt": "Why harsh washes let water escape, why dry skin can still look oily, and how water-binding humectants pair with barrier oils.",
+      "url": "/skin-barrier-water-loss.html"
+    },
+    {
       "title": "SYN-AKE vs Argireline: Expression Line Peptides Compared",
       "category": "Neuro-Peptides",
       "date": "Oct 10, 2026",
@@ -60,6 +69,15 @@
     }
   ],
   "es": [
+    {
+      "title": "Cómo tu barrera cutánea retiene el agua: Humectantes vs. Aceites",
+      "category": "Ciencia de Barrera",
+      "date": "7 de diciembre de 2026",
+      "iso": "2026-12-07",
+      "readTime": "6 min de lectura",
+      "excerpt": "Por qué los limpiadores fuertes dejan escapar el agua, por qué una piel seca puede brillar y cómo trabajan juntos humectantes y aceites.",
+      "url": "/es/skin-barrier-water-loss.html"
+    },
     {
       "title": "SYN-AKE frente a Argireline: Comparativa de péptidos para líneas de expresión",
       "category": "Neuropéptidos",
@@ -108,6 +126,15 @@
   ],
   "de": [
     {
+      "title": "Wie deine Hautbarriere Wasser hält: Feuchthaltemittel vs. Öle",
+      "category": "Hautbarriere",
+      "date": "7. Dezember 2026",
+      "iso": "2026-12-07",
+      "readTime": "6 Min. Lesezeit",
+      "excerpt": "Warum scharfe Reiniger Wasser entweichen lassen, warum trockene Haut glänzen kann und wie Feuchthaltemittel mit Ölen wirken.",
+      "url": "/de/skin-barrier-water-loss.html"
+    },
+    {
       "title": "SYN-AKE vs. Argireline: Mimikfalten-Peptide im klinischen Vergleich",
       "category": "Neuropeptide",
       "date": "10. Oktober 2026",
@@ -154,6 +181,15 @@
     }
   ],
   "fr": [
+    {
+      "title": "Comment la barrière cutanée retient l'eau : Humectants vs Huiles",
+      "category": "Barrière Cutanée",
+      "date": "7 décembre 2026",
+      "iso": "2026-12-07",
+      "readTime": "6 min de lecture",
+      "excerpt": "Pourquoi les nettoyants forts laissent fuir l'eau, pourquoi une peau sèche brille et comment coopèrent humectants et huiles.",
+      "url": "/fr/skin-barrier-water-loss.html"
+    },
     {
       "title": "SYN-AKE vs Argireline : Comparatif des peptides pour rides d'expression",
       "category": "Neuropeptides",
