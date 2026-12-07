@@ -168,6 +168,56 @@
       "reviewUrl": "/hydrossential-review.html",
       "price": "$69.00 / bottle",
       "guarantee": "60-Day Guarantee"
+    },
+    {
+      "key": "paulas-choice-bha",
+      "name": "Paula's Choice 2% BHA",
+      "brand": "Paula's Choice",
+      "category": "BHA Pore Exfoliant",
+      "active": "2% Salicylic Acid (pH 3.2–3.8)",
+      "img": "/img/optimized/paulas-choice-bha-audit.webp",
+      "width": 600,
+      "height": 800,
+      "score": 88,
+      "verdict": "Fragrance-free 4 fl oz leave-on 2% salicylic acid exfoliant at pH 3.2–3.8; high transparency with clear layering limits.",
+      "pros": [
+        "Transparent 8-ingredient fragrance-free INCI at optimal free-acid pH",
+        "Zero drying SD alcohol or essential oils",
+        "Green tea leaf extract helps calm mild stinging"
+      ],
+      "cons": [
+        "Glycol base leaves light slip; conflicts with same-night retinol/AHA",
+        "Sold via Amazon retail without a 60–90 day direct manufacturer guarantee"
+      ],
+      "affiliateUrl": "https://www.amazon.com/dp/B00949CTQQ?tag=dermaudit-20",
+      "reviewUrl": "/paulas-choice-2-bha-review.html",
+      "price": "Amazon (paid link)",
+      "guarantee": "Retail Return Policy"
+    },
+    {
+      "key": "cerave-retinol",
+      "name": "CeraVe Retinol Serum",
+      "brand": "CeraVe",
+      "category": "Encapsulated Retinol",
+      "active": "Encapsulated Retinol + 3 Ceramides",
+      "img": "/img/optimized/cerave-retinol-audit.webp",
+      "width": 600,
+      "height": 800,
+      "score": 84,
+      "verdict": "Barrier-buffered 1 fl oz encapsulated retinol serum built for gentle beginner tolerance; exact retinol dose is undisclosed.",
+      "pros": [
+        "Pairs MVE retinol with ceramides NP/AP/EOP, niacinamide, and hyaluronic acid",
+        "Fragrance-free airless pump shields retinol from light and air",
+        "Cholesterol and phytosphingosine support barrier recovery"
+      ],
+      "cons": [
+        "Exact retinol percentage is undisclosed in the 37-ingredient INCI list",
+        "Shea butter and silicones may feel heavy on very oily skin"
+      ],
+      "affiliateUrl": "https://www.amazon.com/dp/B07XJ7XWLW?tag=dermaudit-20",
+      "reviewUrl": "/cerave-retinol-serum-review.html",
+      "price": "Amazon (paid link)",
+      "guarantee": "Retail Return Policy"
     }
   ],
   "es": [

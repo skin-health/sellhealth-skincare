@@ -18,6 +18,8 @@
 | **Eyelasticity™** | Under-Eye Therapy | Eyeseryl® (Tetrapeptide-5), Regu®-Age, Syn-Coll®, Pro-Coll-One+ | The manufacturer reports reduced under-eye fluid puffiness, dark circle appearance, and crow's feet within 15 to 28 days. | $59.95 |
 | **Dermefface FX7®** | Scar Reduction Therapy | Symglucan (10%), Pro-Coll-One+ (2%), Pentavitin (5%), DL-Panthenol | The manufacturer reports up to a 1,190% increase in Type I collagen synthesis to help flatten surgical and acne scars. | $59.95 |
 | **Hydrossential™** | Botanical Hydration | Jojoba Oil, Gotu Kola, Aloe Vera, Green Tea, Japanese Witch Hazel | Lightweight 30 ml botanical serum; exact percentages are undisclosed in a proprietary blend (60-day ClickBank guarantee). | $69.00 |
+| **Paula's Choice 2% BHA** | BHA Pore Exfoliant | Salicylic Acid (2%), Camellia Oleifera Leaf Extract, Methylpropanediol | Fragrance-free 8-ingredient leave-on liquid at pH 3.2–3.8 for oil-soluble pore exfoliation. | Amazon Retail |
+| **CeraVe Retinol Serum** | Encapsulated Retinol | Encapsulated Retinol, Ceramides NP/AP/EOP, Niacinamide, Hyaluronic Acid | Barrier-buffered 30 ml serum for gentle beginner tolerance; exact retinol percentage is undisclosed. | Amazon Retail |
 
 ## Core Website Architecture
 - [Review Portal](https://dermaudit.com/): Landing page comparing all 6 products, with the conflict matrix.
