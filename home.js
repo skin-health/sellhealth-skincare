@@ -830,7 +830,22 @@
       openPlanner: "Build Routine in Planner",
       auditedFormulas: "View Audited Formulas",
       plannerHref: "/tools/routine-planner.html",
-      reviewsHref: "/reviews/"
+      reviewsHref: "/reviews/",
+      catalogCount: "Showing {n} of {t} audited formulas",
+      slideOf: "{i} of {t}",
+      formulaOf: "Formula {i} of {t}",
+      goToFormula: "Go to {name}",
+      checkPrice: "Check Price",
+      catalogBadges: {
+        kollagen: "Anti-Aging",
+        synevra: "Anti-Aging",
+        illuminatural: "Brightening",
+        eyelasticity: "Periorbital",
+        dermefface: "Scar Care",
+        hydrossential: "Hydration",
+        "paulas-choice-bha": "BHA/AHA",
+        "cerave-retinol": "Retinoids"
+      }
     },
     es: {
       viewOffer: "Ver Oferta",
@@ -863,7 +878,20 @@
       openPlanner: "Crear rutina en el planificador",
       auditedFormulas: "Ver fórmulas auditadas",
       plannerHref: "/es/tools/routine-planner.html",
-      reviewsHref: "/es/reviews/"
+      reviewsHref: "/es/reviews/",
+      catalogCount: "Mostrando {n} de {t} fórmulas analizadas",
+      slideOf: "{i} de {t}",
+      formulaOf: "Fórmula {i} de {t}",
+      goToFormula: "Ir a {name}",
+      checkPrice: "Ver Precio",
+      catalogBadges: {
+        kollagen: "Antiedad",
+        synevra: "Antiedad",
+        illuminatural: "Luminosidad",
+        eyelasticity: "Periorbital",
+        dermefface: "Cicatrices",
+        hydrossential: "Hidratación"
+      }
     },
     de: {
       viewOffer: "Angebot ansehen",
@@ -896,7 +924,20 @@
       openPlanner: "Routine im Planer erstellen",
       auditedFormulas: "Analysierte Formeln ansehen",
       plannerHref: "/de/tools/routine-planner.html",
-      reviewsHref: "/de/reviews/"
+      reviewsHref: "/de/reviews/",
+      catalogCount: "{n} von {t} analysierten Formeln",
+      slideOf: "{i} von {t}",
+      formulaOf: "Formel {i} von {t}",
+      goToFormula: "Zu {name} wechseln",
+      checkPrice: "Preis ansehen",
+      catalogBadges: {
+        kollagen: "Anti-Aging",
+        synevra: "Anti-Aging",
+        illuminatural: "Aufhellung",
+        eyelasticity: "Periorbital",
+        dermefface: "Narbenpflege",
+        hydrossential: "Feuchtigkeit"
+      }
     },
     fr: {
       viewOffer: "Voir l'offre",
@@ -929,7 +970,20 @@
       openPlanner: "Créer une routine dans le planificateur",
       auditedFormulas: "Consulter les formules auditées",
       plannerHref: "/fr/tools/routine-planner.html",
-      reviewsHref: "/fr/reviews/"
+      reviewsHref: "/fr/reviews/",
+      catalogCount: "{n} sur {t} formules auditées",
+      slideOf: "{i} sur {t}",
+      formulaOf: "Formule {i} sur {t}",
+      goToFormula: "Aller à {name}",
+      checkPrice: "Voir le prix",
+      catalogBadges: {
+        kollagen: "Anti-Âge",
+        synevra: "Anti-Âge",
+        illuminatural: "Éclat",
+        eyelasticity: "Péri-orbitaire",
+        dermefface: "Cicatrices",
+        hydrossential: "Hydratation"
+      }
     }
   };
 
@@ -1371,15 +1425,27 @@
     });
   }
 
-  function mapFallbackProducts() {
-    var src = PRODUCTS_BY_LANG.en || [];
+  var CATALOG_BADGE_META = {
+    kollagen: { icon: "fa-dna", color: "#cfa9ff", tone: "violet", tag: "anti-aging" },
+    synevra: { icon: "fa-wand-magic-sparkles", color: "#cfa9ff", tone: "violet", tag: "anti-aging" },
+    illuminatural: { icon: "fa-sun", color: "#ffb13b", tone: "amber", tag: "brightening" },
+    eyelasticity: { icon: "fa-eye", color: "#4fdcff", tone: "cyan", tag: "eyes" },
+    dermefface: { icon: "fa-bandage", color: "#37f5b0", tone: "emerald", tag: "scar-care" },
+    hydrossential: { icon: "fa-droplet", color: "#4fdcff", tone: "cyan", tag: "hydration" },
+    "paulas-choice-bha": { icon: "fa-flask", color: "#4fdcff", tone: "cyan", tag: "bha-aha" },
+    "cerave-retinol": { icon: "fa-vial", color: "#cfa9ff", tone: "violet", tag: "retinoids" }
+  };
+
+  function mapFallbackProducts(curLang) {
+    var lang = curLang || getLang();
+    var src = PRODUCTS_BY_LANG[lang] || PRODUCTS_BY_LANG.en || [];
+    var ui = UI[lang] || UI.en;
+    var badges = ui.catalogBadges || UI.en.catalogBadges || {};
     return src.map(function (p) {
-      var isAmazon = (p.price || "").toLowerCase().indexOf("amazon") !== -1;
-      var catLower = (p.category || "").toLowerCase();
-      var tags = [];
-      if (catLower.indexOf("anti-aging") !== -1 || catLower.indexOf("retinol") !== -1) tags.push("anti-aging");
-      if (catLower.indexOf("bha") !== -1 || catLower.indexOf("exfoliant") !== -1) tags.push("bha-aha");
-      if (catLower.indexOf("brightening") !== -1 || catLower.indexOf("spot") !== -1) tags.push("brightening");
+      var isAmazon = lang === "en" && (p.price || "").toLowerCase().indexOf("amazon") !== -1;
+      var meta = CATALOG_BADGE_META[p.key] || { icon: "fa-dna", color: "#cfa9ff", tone: "violet", tag: "anti-aging" };
+      var tags = [meta.tag];
+      if (p.key === "cerave-retinol") tags.unshift("anti-aging");
       return {
         id: p.key,
         slug: p.key,
@@ -1399,30 +1465,31 @@
         review_url: p.reviewUrl,
         filter_tags: tags,
         visual_badge_config: {
-          icon: isAmazon ? "fa-flask" : "fa-dna",
-          color: isAmazon ? "#4fdcff" : "#cfa9ff",
-          tone: isAmazon ? "cyan" : "violet",
-          label: isAmazon ? (catLower.indexOf("bha") !== -1 ? "BHA/AHA" : "Retinoids") : "Clinical"
+          icon: meta.icon,
+          color: meta.color,
+          tone: meta.tone,
+          label: badges[p.key] || p.category
         }
       };
     });
   }
 
-  function buildCatalogCard(p, index, total) {
-    var ui = UI.en;
+  function buildCatalogCard(p, index, total, curLang) {
+    var ui = UI[curLang || getLang()] || UI.en;
     var badge = p.visual_badge_config || {};
     var tone = badge.tone || "violet";
     var icon = badge.icon || "fa-flask";
     var badgeLabel = badge.label || p.category || "Formula";
     var isAmazon = p.source_type === "amazon";
-    var ctaLabel = isAmazon ? "Check Price" : ui.viewOffer;
+    var ctaLabel = isAmazon ? (ui.checkPrice || "Check Price") : ui.viewOffer;
     var secondTag = isAmazon
       ? '<span class="tag tag-amazon">Amazon (paid link)</span>'
       : '<span class="tag">' + escHtml(p.guarantee_or_policy) + '</span>';
     var score = Number(p.score) || 0;
+    var slideAria = (ui.slideOf || "{i} of {t}").replace("{i}", index + 1).replace("{t}", total);
 
     return '<article class="glass rev catalog-card" role="group" aria-roledescription="slide" aria-label="' +
-      escHtml((index + 1) + " of " + total) + '" data-product-id="' + escHtml(p.id) + '">' +
+      escHtml(slideAria) + '" data-product-id="' + escHtml(p.id) + '">' +
       '<span class="cat-badge" data-tone="' + escHtml(tone) + '"><i class="fa-solid ' + escHtml(icon) + '" aria-hidden="true"></i><span>' + escHtml(badgeLabel) + '</span></span>' +
       '<div class="top">' +
       '<div>' +
@@ -1450,6 +1517,9 @@
     var carousel = $("catalog-carousel");
     var track = $("reviews-grid");
     if (!carousel || !track || !track.classList.contains("catalog-track")) return;
+
+    var curLang = getLang();
+    var ui = UI[curLang] || UI.en;
 
     var searchInput = $("catalog-search");
     var clearSearchBtn = $("catalog-clear");
@@ -1536,7 +1606,7 @@
       if (!cards.length) return;
       var idx = getActiveCardIndex();
       if (userScrolled && idx !== settledIdx && statusEl) {
-        statusEl.textContent = "Formula " + (idx + 1) + " of " + cards.length;
+        statusEl.textContent = (ui.formulaOf || "Formula {i} of {t}").replace("{i}", idx + 1).replace("{t}", cards.length);
       }
       settledIdx = idx;
     }
@@ -1577,7 +1647,7 @@
       }
       dotsEl.hidden = false;
       dotsEl.innerHTML = list.map(function (p, i) {
-        return '<button type="button" class="catalog-dot" data-slide-index="' + i + '" aria-label="Go to ' + escHtml(p.name) + '"></button>';
+        return '<button type="button" class="catalog-dot" data-slide-index="' + i + '" aria-label="' + escHtml((ui.goToFormula || "Go to {name}").replace("{name}", p.name)) + '"></button>';
       }).join("");
     }
 
@@ -1609,7 +1679,9 @@
       });
 
       if (countEl) {
-        countEl.textContent = "Showing " + filteredProducts.length + " of " + allProducts.length + " audited formulas";
+        countEl.textContent = (ui.catalogCount || "Showing {n} of {t} audited formulas")
+          .replace("{n}", filteredProducts.length)
+          .replace("{t}", allProducts.length);
       }
       if (clearSearchBtn) {
         clearSearchBtn.hidden = query.length === 0;
@@ -1623,7 +1695,7 @@
         track.hidden = false;
         if (emptyEl) emptyEl.hidden = true;
         track.innerHTML = filteredProducts.map(function (p, i) {
-          return buildCatalogCard(p, i, filteredProducts.length);
+          return buildCatalogCard(p, i, filteredProducts.length, curLang);
         }).join("");
       }
 
@@ -1798,7 +1870,8 @@
       }
     }, { passive: false });
 
-    var sourceUrl = track.getAttribute("data-source") || "/data/products.json";
+    var defaultSource = curLang === "en" ? "/data/products.json" : "/data/products-" + curLang + ".json";
+    var sourceUrl = track.getAttribute("data-source") || defaultSource;
     if (typeof window.fetch === "function") {
       fetch(sourceUrl)
         .then(function (res) {
@@ -1807,17 +1880,17 @@
         })
         .then(function (data) {
           allProducts = dedupeProducts(data);
-          if (!allProducts.length) allProducts = dedupeProducts(mapFallbackProducts());
+          if (!allProducts.length) allProducts = dedupeProducts(mapFallbackProducts(curLang));
           updateCatalogCounts(allProducts.length);
           renderCatalog();
         })
         .catch(function () {
-          allProducts = dedupeProducts(mapFallbackProducts());
+          allProducts = dedupeProducts(mapFallbackProducts(curLang));
           updateCatalogCounts(allProducts.length);
           renderCatalog();
         });
     } else {
-      allProducts = dedupeProducts(mapFallbackProducts());
+      allProducts = dedupeProducts(mapFallbackProducts(curLang));
       updateCatalogCounts(allProducts.length);
       renderCatalog();
     }

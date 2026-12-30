@@ -1,0 +1,164 @@
+[
+  {
+    "id": "kollagen",
+    "slug": "kollagen-intensiv",
+    "asin": null,
+    "name": "Kollagen Intensiv™",
+    "brand": "Skinception",
+    "category": "Antienvejecimiento y Arrugas",
+    "score": 94,
+    "key_active": "Syn-Coll® (Palmitoil Tripéptido-5)",
+    "guarantee_or_policy": "Garantía de 90 días",
+    "pro": "Aumento del +354% de colágeno con Syn-Coll® informado por el fabricante",
+    "con": "Requiere de 30 a 84 días para la remodelación dérmica completa",
+    "summary": "El fabricante informa que el péptido suizo Syn-Coll® acelera la síntesis de colágeno un 354% para alisar arrugas profundas.",
+    "price_display": "$59.95 / tarro",
+    "source_type": "direct",
+    "affiliate_url": "https://www.kollagenintensiv.com/ct/282956",
+    "review_url": "/es/kollagen-intensiv-review.html",
+    "filter_tags": [
+      "anti-aging"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-dna",
+      "color": "#cfa9ff",
+      "tone": "violet",
+      "label": "Antiedad"
+    }
+  },
+  {
+    "id": "synevra",
+    "slug": "synevra-ultralift",
+    "asin": null,
+    "name": "Synevra UltraLift™",
+    "brand": "Synevra Clinical",
+    "category": "Líneas de Expresión y Entrecejo",
+    "score": 91,
+    "key_active": "Complejo Dipéptido SYN-AKE®",
+    "guarantee_or_policy": "Garantía de 60 días",
+    "pro": "El fabricante informa hasta un 82% menos de frecuencia de contracción",
+    "con": "Requiere aplicación diaria constante",
+    "summary": "Sérum tópico dirigido con dipéptido SYN-AKE® para relajar microcontracciones y suavizar surcos y patas de gallo.",
+    "price_display": "$79.00 / unidad",
+    "source_type": "direct",
+    "affiliate_url": "https://fa90bat349vj5m8h47ps5z4k7l.hop.clickbank.net",
+    "review_url": "/es/synevra-ultralift-review.html",
+    "filter_tags": [
+      "anti-aging"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-wand-magic-sparkles",
+      "color": "#cfa9ff",
+      "tone": "violet",
+      "label": "Antiedad"
+    }
+  },
+  {
+    "id": "illuminatural",
+    "slug": "illuminatural-6i",
+    "asin": null,
+    "name": "Illuminatural 6i™",
+    "brand": "Skinception",
+    "category": "Manchas y Tono de Piel",
+    "score": 90,
+    "key_active": "Alfa-Arbutina y 5% Niacinamida",
+    "guarantee_or_policy": "Garantía de 90 días",
+    "pro": "4 aclaradores botánicos sinérgicos (cero hidroquinona o lejías)",
+    "con": "Ciclos de renovación de melanina tardan entre 30 y 90 días",
+    "summary": "Diseñado con 4 activos botánicos para bloquear la tirosinasa y aclarar manchas solares y melasma sin lejías tóxicas.",
+    "price_display": "$59.95 / frasco",
+    "source_type": "direct",
+    "affiliate_url": "https://www.illuminatural6i.com/ct/282956",
+    "review_url": "/es/illuminatural-6i-review.html",
+    "filter_tags": [
+      "brightening"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-sun",
+      "color": "#ffb13b",
+      "tone": "amber",
+      "label": "Luminosidad"
+    }
+  },
+  {
+    "id": "eyelasticity",
+    "slug": "eyelasticity",
+    "asin": null,
+    "name": "Eyelasticity™",
+    "brand": "Skinception",
+    "category": "Ojeras y Bolsas",
+    "score": 89,
+    "key_active": "Eyeseryl® (Tetrapéptido-5) + Regu®-Age",
+    "guarantee_or_policy": "Garantía de 67 días",
+    "pro": "Favorece el drenaje linfático y reduce la microcongestión",
+    "con": "Formulado exclusivamente para la zona periorbital delicada",
+    "summary": "Terapia multipeptídica para el contorno de ojos; el fabricante informa reducción significativa de hinchazón periorbital y ojeras en 28 días.",
+    "price_display": "$59.95 / frasco",
+    "source_type": "direct",
+    "affiliate_url": "https://www.naturalhealthsource.com/products/eyelasticity-age-defying-eye-therapy/?aid=282956",
+    "review_url": "/es/eyelasticity-review.html",
+    "filter_tags": [
+      "eyes"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-eye",
+      "color": "#4fdcff",
+      "tone": "cyan",
+      "label": "Periorbital"
+    }
+  },
+  {
+    "id": "dermefface",
+    "slug": "dermefface-fx7",
+    "asin": null,
+    "name": "Dermefface FX7®",
+    "brand": "Skinception",
+    "category": "Remodelación de Cicatrices",
+    "score": 92,
+    "key_active": "10,0% Symglucan® + Pro-Coll-One+",
+    "guarantee_or_policy": "Garantía de 90 días",
+    "pro": "Symglucan al 10% para acelerar la renovación celular biológica",
+    "con": "Cicatrices maduras requieren entre 3 y 6 meses de constancia",
+    "summary": "Formulado con Symglucan al 10% y Pro-Coll-One+; el fabricante informa un aumento del 1.190% en síntesis de colágeno para aplanar cicatrices.",
+    "price_display": "$59.95 / tubo",
+    "source_type": "direct",
+    "affiliate_url": "https://www.dermeffacefx7.com/ct/282956",
+    "review_url": "/es/dermefface-fx7-review.html",
+    "filter_tags": [
+      "scar-care"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-bandage",
+      "color": "#37f5b0",
+      "tone": "emerald",
+      "label": "Cicatrices"
+    }
+  },
+  {
+    "id": "hydrossential",
+    "slug": "hydrossential",
+    "asin": null,
+    "name": "Hydrossential™",
+    "brand": "Hydrossential",
+    "category": "Hidratación Botánica",
+    "score": 76,
+    "key_active": "Jojoba, Gotu Kola y Aloe Vera",
+    "guarantee_or_policy": "Garantía de 60 días",
+    "pro": "Sérum ligero con gotero de 30 ml de rápida absorción",
+    "con": "Mezcla patentada sin porcentajes exactos en línea",
+    "summary": "Sérum ligero de 30 ml con extractos de jojoba, aloe vera, gotu kola y té verde. Las proporciones exactas permanecen en una mezcla patentada.",
+    "price_display": "$69.00 / frasco",
+    "source_type": "direct",
+    "affiliate_url": "https://21ac6covthykdn0bzbwe5hhh1d.hop.clickbank.net",
+    "review_url": "/es/hydrossential-review.html",
+    "filter_tags": [
+      "hydration"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-droplet",
+      "color": "#4fdcff",
+      "tone": "cyan",
+      "label": "Hidratación"
+    }
+  }
+]
