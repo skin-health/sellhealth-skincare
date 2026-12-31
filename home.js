@@ -16,7 +16,7 @@
   var ORDER = MATRIX.ORDER;
   function getMatrix() { return MATRIX.getMatrix(); }
 
-  /* ---------- REVIEWS DATA BY LANGUAGE (8 EN / 6 ES, DE, FR) ---------- */
+  /* ---------- REVIEWS DATA BY LANGUAGE (9 EN / 7 ES, DE, FR) ---------- */
   var PRODUCTS_BY_LANG = {
   "en": [
     {
@@ -218,6 +218,31 @@
       "reviewUrl": "/cerave-retinol-serum-review.html",
       "price": "Amazon (paid link)",
       "guarantee": "Retail Return Policy"
+    },
+    {
+      "key": "timeless-vitamin-c",
+      "name": "Timeless 20% Vitamin C + E Ferulic",
+      "brand": "Timeless Skin Care",
+      "category": "L-Ascorbic Acid Serum",
+      "active": "20% L-Ascorbic Acid + Vit E & Ferulic",
+      "img": "/img/optimized/timeless-vitamin-c-audit.webp",
+      "width": 600,
+      "height": 800,
+      "score": 86,
+      "verdict": "Fragrance-free 1 fl oz pure 20% L-ascorbic acid serum stabilized with vitamin E and ferulic acid; exact co-active percentages and pH are unpublished.",
+      "pros": [
+        "11-ingredient fragrance-free INCI with disclosed 20% L-ascorbic acid",
+        "Opaque pump packaging limits light and air exposure",
+        "Pairs vitamin E (alpha tocopherol) with ferulic acid stabilizer"
+      ],
+      "cons": [
+        "Finished pH and Vit E/ferulic % unlisted; oxidizes within 3–6 months",
+        "Sold via Amazon retail without a 60-day direct manufacturer guarantee"
+      ],
+      "affiliateUrl": "https://www.amazon.com/dp/B0036BI56G?tag=dermaudit-20",
+      "reviewUrl": "/timeless-vitamin-c-review.html",
+      "price": "Amazon (paid link)",
+      "guarantee": "Retail Return Policy"
     }
   ],
   "es": [
@@ -370,6 +395,31 @@
       "reviewUrl": "/es/hydrossential-review.html",
       "price": "$69.00 / frasco",
       "guarantee": "Garantía de 60 días"
+    },
+    {
+      "key": "timeless-vitamin-c",
+      "name": "Timeless 20% Vitamin C + E Ferulic",
+      "brand": "Timeless Skin Care",
+      "category": "Sérum de Ácido L-Ascórbico",
+      "active": "20% Ácido L-Ascórbico + Vit E y Ferúlico",
+      "img": "/img/optimized/timeless-vitamin-c-audit.webp",
+      "width": 600,
+      "height": 800,
+      "score": 86,
+      "verdict": "Sérum sin fragancia de 30 ml con 20% de ácido L-ascórbico estabilizado con vitamina E y ácido ferúlico; pH y co-activos sin porcentajes publicados.",
+      "pros": [
+        "INCI sin fragancia de 11 ingredientes con 20% de ácido L-ascórbico",
+        "Envase opaco con bomba que reduce la exposición al aire y la luz",
+        "Combina vitamina E (alfa-tocoferol) y ácido ferúlico"
+      ],
+      "cons": [
+        "pH final y % de Vit E/ferúlico sin publicar; se oxida en 3–6 meses",
+        "Vendido en Amazon sin garantía directa de 60 días del fabricante"
+      ],
+      "affiliateUrl": "https://www.amazon.com/dp/B0036BI56G?tag=dermaudit-20",
+      "reviewUrl": "/es/timeless-vitamin-c-review.html",
+      "price": "Amazon (enlace de pago)",
+      "guarantee": "Política de Devoluciones"
     }
   ],
   "de": [
@@ -522,6 +572,31 @@
       "reviewUrl": "/de/hydrossential-review.html",
       "price": "$69.00 / Flakon",
       "guarantee": "60 Tage Garantie"
+    },
+    {
+      "key": "timeless-vitamin-c",
+      "name": "Timeless 20% Vitamin C + E Ferulic",
+      "brand": "Timeless Skin Care",
+      "category": "L-Ascorbinsäure-Serum",
+      "active": "20% L-Ascorbinsäure + Vit E & Ferulasäure",
+      "img": "/img/optimized/timeless-vitamin-c-audit.webp",
+      "width": 600,
+      "height": 800,
+      "score": 86,
+      "verdict": "Parfümfreies 30-ml-Serum mit 20% L-Ascorbinsäure, Vitamin E und Ferulasäure; genauer End-pH und Co-Wirkstoffanteile sind nicht veröffentlicht.",
+      "pros": [
+        "Parfümfreie 11-Stoff-INCI mit deklarierten 20% L-Ascorbinsäure",
+        "Lichtgeschützter Pumpspender bremst Oxidation durch Luft und UV",
+        "Kombiniert Vitamin E (Alpha-Tocopherol) und Ferulasäure"
+      ],
+      "cons": [
+        "End-pH und Vit-E/Ferulasäure-% fehlen; oxidiert in 3–6 Monaten",
+        "Über Amazon ohne direkte 60-Tage-Herstellergarantie erhältlich"
+      ],
+      "affiliateUrl": "https://www.amazon.com/dp/B0036BI56G?tag=dermaudit-20",
+      "reviewUrl": "/de/timeless-vitamin-c-review.html",
+      "price": "Amazon (bezahlter Link)",
+      "guarantee": "Händler-Rückgaberecht"
     }
   ],
   "fr": [
@@ -674,6 +749,31 @@
       "reviewUrl": "/fr/hydrossential-review.html",
       "price": "69,00 $ / flacon",
       "guarantee": "Garantie de 60 jours"
+    },
+    {
+      "key": "timeless-vitamin-c",
+      "name": "Timeless 20% Vitamin C + E Ferulic",
+      "brand": "Timeless Skin Care",
+      "category": "Sérum à l'Acide L-Ascorbique",
+      "active": "20% Acide L-Ascorbique + Vit E & Férulique",
+      "img": "/img/optimized/timeless-vitamin-c-audit.webp",
+      "width": 600,
+      "height": 800,
+      "score": 86,
+      "verdict": "Sérum sans parfum de 30 ml à 20% d'acide L-ascorbique stabilisé avec vitamine E et acide férulique ; pH final et taux des co-actifs non divulgués.",
+      "pros": [
+        "INCI sans parfum de 11 ingrédients avec 20% d'acide L-ascorbique",
+        "Flacon pompe opaque limitant l'exposition à l'air et à la lumière",
+        "Associe vitamine E (alpha-tocophérol) et acide férulique"
+      ],
+      "cons": [
+        "pH final et % Vit E/férulique non publiés ; s'oxyde en 3 à 6 mois",
+        "Vendu sur Amazon sans garantie directe de 60 jours du fabricant"
+      ],
+      "affiliateUrl": "https://www.amazon.com/dp/B0036BI56G?tag=dermaudit-20",
+      "reviewUrl": "/fr/timeless-vitamin-c-review.html",
+      "price": "Amazon (lien rémunéré)",
+      "guarantee": "Politique de retour"
     }
   ]
 };
@@ -836,6 +936,7 @@
       formulaOf: "Formula {i} of {t}",
       goToFormula: "Go to {name}",
       checkPrice: "Check Price",
+      amazonPaidLink: "Amazon (paid link)",
       catalogBadges: {
         kollagen: "Anti-Aging",
         synevra: "Anti-Aging",
@@ -844,7 +945,8 @@
         dermefface: "Scar Care",
         hydrossential: "Hydration",
         "paulas-choice-bha": "BHA/AHA",
-        "cerave-retinol": "Retinoids"
+        "cerave-retinol": "Retinoids",
+        "timeless-vitamin-c": "Vitamin C"
       }
     },
     es: {
@@ -884,13 +986,15 @@
       formulaOf: "Fórmula {i} de {t}",
       goToFormula: "Ir a {name}",
       checkPrice: "Ver Precio",
+      amazonPaidLink: "Amazon (enlace de pago)",
       catalogBadges: {
         kollagen: "Antiedad",
         synevra: "Antiedad",
         illuminatural: "Luminosidad",
         eyelasticity: "Periorbital",
         dermefface: "Cicatrices",
-        hydrossential: "Hidratación"
+        hydrossential: "Hidratación",
+        "timeless-vitamin-c": "Vitamina C"
       }
     },
     de: {
@@ -930,13 +1034,15 @@
       formulaOf: "Formel {i} von {t}",
       goToFormula: "Zu {name} wechseln",
       checkPrice: "Preis ansehen",
+      amazonPaidLink: "Amazon (bezahlter Link)",
       catalogBadges: {
         kollagen: "Anti-Aging",
         synevra: "Anti-Aging",
         illuminatural: "Aufhellung",
         eyelasticity: "Periorbital",
         dermefface: "Narbenpflege",
-        hydrossential: "Feuchtigkeit"
+        hydrossential: "Feuchtigkeit",
+        "timeless-vitamin-c": "Vitamin C"
       }
     },
     fr: {
@@ -976,13 +1082,15 @@
       formulaOf: "Formule {i} sur {t}",
       goToFormula: "Aller à {name}",
       checkPrice: "Voir le prix",
+      amazonPaidLink: "Amazon (lien rémunéré)",
       catalogBadges: {
         kollagen: "Anti-Âge",
         synevra: "Anti-Âge",
         illuminatural: "Éclat",
         eyelasticity: "Péri-orbitaire",
         dermefface: "Cicatrices",
-        hydrossential: "Hydratation"
+        hydrossential: "Hydratation",
+        "timeless-vitamin-c": "Vitamine C"
       }
     }
   };
@@ -1433,7 +1541,8 @@
     dermefface: { icon: "fa-bandage", color: "#37f5b0", tone: "emerald", tag: "scar-care" },
     hydrossential: { icon: "fa-droplet", color: "#4fdcff", tone: "cyan", tag: "hydration" },
     "paulas-choice-bha": { icon: "fa-flask", color: "#4fdcff", tone: "cyan", tag: "bha-aha" },
-    "cerave-retinol": { icon: "fa-vial", color: "#cfa9ff", tone: "violet", tag: "retinoids" }
+    "cerave-retinol": { icon: "fa-vial", color: "#cfa9ff", tone: "violet", tag: "retinoids" },
+    "timeless-vitamin-c": { icon: "fa-sun", color: "#ffb13b", tone: "amber", tag: "brightening" }
   };
 
   function mapFallbackProducts(curLang) {
@@ -1442,10 +1551,11 @@
     var ui = UI[lang] || UI.en;
     var badges = ui.catalogBadges || UI.en.catalogBadges || {};
     return src.map(function (p) {
-      var isAmazon = lang === "en" && (p.price || "").toLowerCase().indexOf("amazon") !== -1;
+      var isAmazon = (p.price || "").toLowerCase().indexOf("amazon") !== -1 || (p.affiliateUrl || "").indexOf("amazon.com/dp/") !== -1;
       var meta = CATALOG_BADGE_META[p.key] || { icon: "fa-dna", color: "#cfa9ff", tone: "violet", tag: "anti-aging" };
       var tags = [meta.tag];
       if (p.key === "cerave-retinol") tags.unshift("anti-aging");
+      if (p.key === "timeless-vitamin-c") tags.push("antioxidants");
       return {
         id: p.key,
         slug: p.key,
@@ -1482,8 +1592,9 @@
     var badgeLabel = badge.label || p.category || "Formula";
     var isAmazon = p.source_type === "amazon";
     var ctaLabel = isAmazon ? (ui.checkPrice || "Check Price") : ui.viewOffer;
+    var amazonLabel = ui.amazonPaidLink || "Amazon (paid link)";
     var secondTag = isAmazon
-      ? '<span class="tag tag-amazon">Amazon (paid link)</span>'
+      ? '<span class="tag tag-amazon">' + escHtml(amazonLabel) + '</span>'
       : '<span class="tag">' + escHtml(p.guarantee_or_policy) + '</span>';
     var score = Number(p.score) || 0;
     var slideAria = (ui.slideOf || "{i} of {t}").replace("{i}", index + 1).replace("{t}", total);

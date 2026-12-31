@@ -160,5 +160,33 @@
       "tone": "cyan",
       "label": "Feuchtigkeit"
     }
+  },
+  {
+    "id": "timeless-vitamin-c",
+    "slug": "timeless-vitamin-c",
+    "asin": "B0036BI56G",
+    "name": "Timeless 20% Vitamin C + E Ferulic",
+    "brand": "Timeless Skin Care",
+    "category": "L-Ascorbinsäure-Serum",
+    "score": 86,
+    "key_active": "20% L-Ascorbinsäure + Vit E & Ferulasäure",
+    "guarantee_or_policy": "Händler-Rückgaberecht",
+    "pro": "Parfümfreie 11-Stoff-INCI mit deklarierten 20% L-Ascorbinsäure",
+    "con": "End-pH und Vit-E/Ferulasäure-% fehlen; oxidiert in 3–6 Monaten",
+    "summary": "Parfümfreies 30-ml-Serum mit 20% L-Ascorbinsäure, Vitamin E und Ferulasäure; genauer End-pH und Co-Wirkstoffanteile sind nicht veröffentlicht.",
+    "price_display": "Amazon (bezahlter Link)",
+    "source_type": "amazon",
+    "affiliate_url": "https://www.amazon.com/dp/B0036BI56G?tag=dermaudit-20",
+    "review_url": "/de/timeless-vitamin-c-review.html",
+    "filter_tags": [
+      "brightening",
+      "antioxidants"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-sun",
+      "color": "#ffb13b",
+      "tone": "amber",
+      "label": "Vitamin C"
+    }
   }
 ]

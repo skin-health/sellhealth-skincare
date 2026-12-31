@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Abstract 20% L-Ascorbic Acid Antioxidant Serum Illustration</title>
+  <desc id="svg-desc">Unbranded dark clinical editorial illustration of a minimal opaque pump serum bottle accented in amber with a VC 20% L-AA active badge.</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#ffb13b" stop-opacity="0.24"/>
+      <stop offset="38%" stop-color="#6b35d6" stop-opacity="0.16"/>
+      <stop offset="76%" stop-color="#0b0618" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#05030b" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#080512"/>
+      <stop offset="82%" stop-color="#0d081d"/>
+      <stop offset="100%" stop-color="#05030a"/>
+    </linearGradient>
+    <linearGradient id="bottleBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#171226"/>
+      <stop offset="18%" stop-color="#261f38"/>
+      <stop offset="52%" stop-color="#1a152a"/>
+      <stop offset="88%" stop-color="#120e1e"/>
+      <stop offset="100%" stop-color="#291f3d"/>
+    </linearGradient>
+    <linearGradient id="amberBand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffcf6b"/>
+      <stop offset="48%" stop-color="#ffb13b"/>
+      <stop offset="100%" stop-color="#d46b1a"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d182d" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#2f2746" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#151121" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="nozzleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5e2f0"/>
+      <stop offset="55%" stop-color="#cfc8e3"/>
+      <stop offset="100%" stop-color="#9e95b8"/>
+    </linearGradient>
+    <linearGradient id="rimAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ffb13b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4fdcff" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="orbAmber" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fff0c9" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#ffb13b" stop-opacity="0.65"/>
+      <stop offset="80%" stop-color="#5c2d12" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffb13b" stop-opacity="0.08"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ede2ff" stop-opacity="0.88"/>
+      <stop offset="32%" stop-color="#a66bff" stop-opacity="0.45"/>
+      <stop offset="82%" stop-color="#26134a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#4fdcff" stop-opacity="0.08"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#17102c" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#040208" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="reflectionGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffb13b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#040208" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="glowBadge" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#ffb13b" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="800" fill="url(#bgBase)"/>
+  <rect width="600" height="800" fill="url(#bgGlow)"/>
+
+  <!-- Subtle editorial grid rings -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="300" cy="390" r="248" stroke="#ffb13b" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="3 7"/>
+    <circle cx="300" cy="390" r="196" stroke="#a66bff" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="300" cy="390" r="144" stroke="#ffb13b" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+    <line x1="60" y1="654" x2="540" y2="654" stroke="#ffb13b" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+
+  <!-- Decorative molecular hex motif (background) -->
+  <g transform="translate(300,390)" fill="none" stroke="#ffb13b" stroke-opacity="0.1" stroke-width="1.2">
+    <polygon points="0,-168 145,-84 145,84 0,168 -145,84 -145,-84"/>
+  </g>
+
+  <!-- Ambient floor glow -->
+  <ellipse cx="300" cy="656" rx="135" ry="18" fill="#ffb13b" fill-opacity="0.22" filter="url(#softBlur)"/>
+
+  <!-- Floor plane -->
+  <rect x="0" y="654" width="600" height="146" fill="url(#floorGrad)"/>
+  <line x1="0" y1="654" x2="600" y2="654" stroke="#3c2b66" stroke-opacity="0.5" stroke-width="1"/>
+
+  <!-- Subtle bottle reflection -->
+  <rect x="220" y="655" width="160" height="90" rx="8" fill="url(#reflectionGrad)"/>
+
+  <!-- Floating antioxidant spheres -->
+  <g>
+    <circle cx="132" cy="264" r="44" fill="url(#orbAmber)" stroke="#ffd68a" stroke-opacity="0.32" stroke-width="1"/>
+    <ellipse cx="117" cy="248" rx="12" ry="7" transform="rotate(-28 117 248)" fill="#fff8e3" fill-opacity="0.65"/>
+
+    <circle cx="468" cy="422" r="38" fill="url(#orbAmber)" stroke="#ffd68a" stroke-opacity="0.28" stroke-width="1"/>
+    <ellipse cx="455" cy="409" rx="10" ry="6" transform="rotate(-28 455 409)" fill="#fff8e3" fill-opacity="0.62"/>
+
+    <circle cx="164" cy="516" r="22" fill="url(#orbViolet)" stroke="#b794ff" stroke-opacity="0.34" stroke-width="1"/>
+    <ellipse cx="156" cy="508" rx="6" ry="3.5" transform="rotate(-28 156 508)" fill="#ffffff" fill-opacity="0.65"/>
+
+    <circle cx="446" cy="228" r="17" fill="url(#orbViolet)" stroke="#b794ff" stroke-opacity="0.3" stroke-width="1"/>
+    <ellipse cx="440" cy="222" rx="4.5" ry="2.5" transform="rotate(-28 440 222)" fill="#ffffff" fill-opacity="0.6"/>
+  </g>
+
+  <!-- Minimal top editorial pill badge -->
+  <g filter="url(#glowBadge)">
+    <rect x="196" y="60" width="208" height="38" rx="19" fill="#181024" fill-opacity="0.92" stroke="#ffb13b" stroke-opacity="0.68" stroke-width="1.2"/>
+    <circle cx="222" cy="79" r="5" fill="#ffb13b"/>
+    <text x="310" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.6" fill="#ffcf6b">VC &#183; 20% L-AA</text>
+  </g>
+
+  <!-- Abstract unbranded opaque airless pump bottle silhouette -->
+  <g>
+    <!-- Ground shadow -->
+    <ellipse cx="300" cy="656" rx="86" ry="8" fill="#000000" fill-opacity="0.72"/>
+
+    <!-- Bottle outer shadow/glow edge -->
+    <rect x="219" y="256" width="162" height="398" rx="12" fill="none" stroke="url(#rimAmber)" stroke-width="1.6"/>
+
+    <!-- Main opaque bottle body -->
+    <rect x="220" y="257" width="160" height="396" rx="11" fill="url(#bottleBody)"/>
+
+    <!-- Minimal color-coded class band (amber for Vitamin C) -->
+    <path d="M220 318 H380 V408 Q300 426 220 398 Z" fill="url(#amberBand)" fill-opacity="0.92"/>
+    <path d="M220 398 Q300 426 380 408 V414 Q300 432 220 404 Z" fill="#fff0c9" fill-opacity="0.32"/>
+
+    <!-- Vertical specular highlight along left barrel -->
+    <rect x="234" y="264" width="12" height="382" rx="6" fill="#ffffff" fill-opacity="0.08"/>
+
+    <!-- Collar -->
+    <rect x="220" y="232" width="160" height="28" rx="4" fill="#231c36" stroke="#534278" stroke-opacity="0.55" stroke-width="1"/>
+    <rect x="220" y="232" width="160" height="6" rx="2" fill="#ffb13b" fill-opacity="0.32"/>
+
+    <!-- Translucent overcap -->
+    <rect x="223" y="138" width="154" height="96" rx="8" fill="url(#capGrad)" stroke="#a89bc7" stroke-opacity="0.32" stroke-width="1"/>
+    <!-- Internal pump stem & nozzle -->
+    <rect x="284" y="206" width="32" height="28" fill="url(#nozzleGrad)"/>
+    <path d="M272 172 H326 Q334 172 334 180 V192 Q334 198 328 198 H308 V208 H282 V190 Q272 190 272 182 Z" fill="url(#nozzleGrad)"/>
+    <rect x="331" y="180" width="5" height="9" rx="1" fill="#181227"/>
+
+    <!-- Cap specular line -->
+    <line x1="238" y1="146" x2="238" y2="226" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Minimal geometric active symbol on bottle (unbranded) -->
+    <g transform="translate(300,362)">
+      <text x="0" y="4" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" letter-spacing="2" fill="#150d06" fill-opacity="0.9">VC</text>
+      <text x="0" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#150d06" fill-opacity="0.78">ANTIOXIDANT</text>
+    </g>
+
+    <!-- Minimal concentration-tier bars (no brand text) -->
+    <rect x="252" y="492" width="96" height="4" rx="2" fill="#ffb13b" fill-opacity="0.72"/>
+    <rect x="262" y="512" width="76" height="3" rx="1.5" fill="#d7d0ec" fill-opacity="0.28"/>
+    <rect x="272" y="528" width="56" height="3" rx="1.5" fill="#d7d0ec" fill-opacity="0.18"/>
+
+    <!-- Minimal hexagonal badge mark -->
+    <g transform="translate(300,582)">
+      <rect x="-46" y="-14" width="92" height="28" rx="14" fill="#ffb13b" fill-opacity="0.14" stroke="#ffb13b" stroke-opacity="0.52" stroke-width="1"/>
+      <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#ffd68a">20% TIER</text>
+    </g>
+  </g>
+
+  <!-- Minimal bottom caption inside floor zone -->
+  <text x="300" y="726" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.2" fill="#cfc7e6" fill-opacity="0.65">L-ASCORBIC &#183; VIT E &#183; FERULIC</text>
+  <text x="300" y="750" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#9a90b8" fill-opacity="0.52">UNBRANDED CLINICAL AUDIT GRAPHIC</text>
+</svg>

@@ -215,5 +215,33 @@
       "tone": "violet",
       "label": "Retinoids"
     }
+  },
+  {
+    "id": "timeless-vitamin-c",
+    "slug": "timeless-vitamin-c",
+    "asin": "B0036BI56G",
+    "name": "Timeless 20% Vitamin C + E Ferulic",
+    "brand": "Timeless Skin Care",
+    "category": "L-Ascorbic Acid Serum",
+    "score": 86,
+    "key_active": "20% L-Ascorbic Acid + Vit E & Ferulic",
+    "guarantee_or_policy": "Retail Return Policy",
+    "pro": "11-ingredient fragrance-free INCI with disclosed 20% L-ascorbic acid",
+    "con": "Finished pH and Vit E/ferulic % unlisted; oxidizes within 3–6 months",
+    "summary": "Fragrance-free 1 fl oz pure 20% L-ascorbic acid serum stabilized with vitamin E and ferulic acid; exact co-active percentages and pH are unpublished.",
+    "price_display": "Amazon (paid link)",
+    "source_type": "amazon",
+    "affiliate_url": "https://www.amazon.com/dp/B0036BI56G?tag=dermaudit-20",
+    "review_url": "/timeless-vitamin-c-review.html",
+    "filter_tags": [
+      "brightening",
+      "antioxidants"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-sun",
+      "color": "#ffb13b",
+      "tone": "amber",
+      "label": "Vitamin C"
+    }
   }
 ]
